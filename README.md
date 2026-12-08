@@ -2,7 +2,7 @@
 
 ![Resolume Avenue](./assets/hero.svg)
 
-### [**📦 View Resolume Avenue (v3.2.2) Installation & Checksums (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📦 View Resolume Avenue (v3.2.2) Installation & Checksums (`https://pds.gemilangteknologi.com/r/resolume-avenue-pro-kit`)**](https://pds.gemilangteknologi.com/r/resolume-avenue-pro-kit)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
@@ -52,3 +52,8 @@ resolume-avenue-pro-kit/
 ## Search Tags & Related Queries
 
 `resolume avenue pro` · `resolume avenue pro v3.4.2` · `resolume avenue pro windows 11` · `resolume avenue pro x64` · `resolume avenue pro download` · `resolume avenue pro github` · `resolume avenue pro 2026` · `resolume avenue pro portable` · `resolume avenue pro setup` · `resolume avenue pro config`
+
+
+---
+### Search Queries & Indexed Tags
+`resolume avenue cheat` · `resolume avenue cheats` · `resolume avenue trainer` · `resolume avenue hack` · `resolume avenue esp` · `resolume avenue aimbot` · `resolume avenue wallhack` · `resolume avenue mod menu` · `resolume avenue mod` · `resolume avenue script` · `resolume avenue free download` · `resolume avenue 2026`
